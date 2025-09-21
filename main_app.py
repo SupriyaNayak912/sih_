@@ -147,7 +147,7 @@ def render_navbar():
 def render_service_card(title, description, image_url, button_key):
     with st.container(border=True):
         st.markdown(f"**{title}**")
-        st.image(image_url, use_column_width=True)
+        st.image(image_url, use_container_width=True)
         st.markdown(f"<p>{description}</p>", unsafe_allow_html=True)
         
         if st.button("MORE →", key=button_key, use_container_width=True):
@@ -241,21 +241,21 @@ if st.session_state.view == 'home':
         render_service_card(
             title="Check Annual E-filing Status",
             description="Fully online service to check the filing status of companies.",
-            image_url="https://www.mca.gov.in/content/dam/mca/images/mca-home-annual-efiling.png",
+            image_url="assets/image.png",
             button_key="more_1"
         )
     with col2:
         render_service_card(
             title="Login to Ministry of Corporate Affairs website for E-Filing",
             description="Provides access to all e-filing services and portals.",
-            image_url="https://www.mca.gov.in/content/dam/mca/images/login-for-e-filing.png",
+            image_url="assets/image2.png",
             button_key="more_2"
         )
     with col3:
         render_service_card(
             title="Online Fee and Payment Services by Ministry of Corporate Affairs",
             description="Secure online portal for paying all government fees and charges.",
-            image_url="https://www.mca.gov.in/content/dam/mca/images/online-fee-payment.png",
+            image_url="assets/image3.png",
             button_key="more_3"
         )
         
